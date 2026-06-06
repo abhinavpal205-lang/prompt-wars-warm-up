@@ -1,0 +1,39 @@
+# Secrets
+.env
+
+# Dependencies
+node_modules/
+.venv/
+venv/
+
+# Build output
+dist/
+build/
+*.egg-info/
+
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Coverage
+coverage/
+.coverage
+htmlcov/
+
+# Logs & OS noise
+*.log
+.DS_Store
+
+# Editor
+.idea/
+.vscode/
+
+# Media / binaries (keep repo < 10 MB)
+*.mp3
+*.wav
+*.mp4
+*.onnx
+*.bin
