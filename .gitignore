@@ -37,3 +37,6 @@ htmlcov/
 *.mp4
 *.onnx
 *.bin
+
+# TypeScript build info
+*.tsbuildinfo
